@@ -1,0 +1,17 @@
+services:
+  ollama:
+    image: ollama/ollama:latest
+    volumes:
+      - ollamadata:/root/.ollama
+    restart: unless-stopped
+
+  api:
+    environment:
+      OLLAMA_URL: http://ollama:11434
+
+  worker:
+    environment:
+      OLLAMA_URL: http://ollama:11434
+
+volumes:
+  ollamadata:
