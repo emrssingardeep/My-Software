@@ -1,0 +1,2 @@
+Alembic migrations for English Lab.
+Run via `alembic upgrade head` (invoked automatically by app.init_db).
